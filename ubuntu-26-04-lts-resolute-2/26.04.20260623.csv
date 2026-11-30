@@ -1207,6 +1207,8 @@ CVE-2026-99794,high,,20260623,resolute,bpftool,,https://ubuntu.com/security/CVE-
 CVE-2026-99798,high,,20260623,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-99798,7.7.0+7.0.0-22.22,pending,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-22.22?distro=resolute
 CVE-2026-99800,high,,20260623,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-99800,7.7.0+7.0.0-22.22,pending,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-22.22?distro=resolute
 CVE-2026-99804,high,,20260623,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-99804,7.7.0+7.0.0-22.22,pending,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-22.22?distro=resolute
+CVE-2026-99806,high,,20260623,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-99806,7.7.0+7.0.0-22.22,pending,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-22.22?distro=resolute
+CVE-2026-99807,high,,20260623,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-99807,7.7.0+7.0.0-22.22,pending,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-22.22?distro=resolute
 CVE-2026-99999,high,,20260623,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-99999,7.7.0+7.0.0-22.22,7.7.0+7.0.0-44.44,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-22.22?distro=resolute
 CVE-2026-111497,high,,20260623,resolute,libbrotli1,,https://ubuntu.com/security/CVE-2026-111497,1.2.0-3build1,1.2.0-3ubuntu0.1,,,pkg:deb/ubuntu/libbrotli1@1.2.0-3build1?distro=resolute
 CVE-2022-25235,high,,20260623,resolute,libexpat1,,https://ubuntu.com/security/CVE-2022-25235,2.7.4-1,2.7.4-1ubuntu0.3,,,pkg:deb/ubuntu/libexpat1@2.7.4-1?distro=resolute
@@ -1746,6 +1748,8 @@ CVE-2026-99794,high,,20260623,resolute,linux-libc-dev,,https://ubuntu.com/securi
 CVE-2026-99798,high,,20260623,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-99798,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-22.22?distro=resolute
 CVE-2026-99800,high,,20260623,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-99800,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-22.22?distro=resolute
 CVE-2026-99804,high,,20260623,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-99804,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-22.22?distro=resolute
+CVE-2026-99806,high,,20260623,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-99806,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-22.22?distro=resolute
+CVE-2026-99807,high,,20260623,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-99807,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-22.22?distro=resolute
 CVE-2026-99999,high,,20260623,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-99999,7.0.0-22.22,7.0.0-44.44,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-22.22?distro=resolute
 CVE-2022-50240,high,,20260623,resolute,linux-perf,,https://ubuntu.com/security/CVE-2022-50240,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-perf@7.0.0-22.22?distro=resolute
 CVE-2025-10263,high,,20260623,resolute,linux-perf,,https://ubuntu.com/security/CVE-2025-10263,7.0.0-22.22,7.0.0-44.44,,,pkg:deb/ubuntu/linux-perf@7.0.0-22.22?distro=resolute
@@ -2955,6 +2959,8 @@ CVE-2026-99794,high,,20260623,resolute,linux-perf,,https://ubuntu.com/security/C
 CVE-2026-99798,high,,20260623,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-99798,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-perf@7.0.0-22.22?distro=resolute
 CVE-2026-99800,high,,20260623,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-99800,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-perf@7.0.0-22.22?distro=resolute
 CVE-2026-99804,high,,20260623,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-99804,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-perf@7.0.0-22.22?distro=resolute
+CVE-2026-99806,high,,20260623,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-99806,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-perf@7.0.0-22.22?distro=resolute
+CVE-2026-99807,high,,20260623,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-99807,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-perf@7.0.0-22.22?distro=resolute
 CVE-2026-99999,high,,20260623,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-99999,7.0.0-22.22,7.0.0-44.44,,,pkg:deb/ubuntu/linux-perf@7.0.0-22.22?distro=resolute
 CVE-2022-50240,high,,20260623,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2022-50240,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-22.22?distro=resolute
 CVE-2025-10263,high,,20260623,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2025-10263,7.0.0-22.22,7.0.0-44.44,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-22.22?distro=resolute
@@ -4164,6 +4170,8 @@ CVE-2026-99794,high,,20260623,resolute,linux-tools-common,,https://ubuntu.com/se
 CVE-2026-99798,high,,20260623,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-99798,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-22.22?distro=resolute
 CVE-2026-99800,high,,20260623,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-99800,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-22.22?distro=resolute
 CVE-2026-99804,high,,20260623,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-99804,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-22.22?distro=resolute
+CVE-2026-99806,high,,20260623,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-99806,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-22.22?distro=resolute
+CVE-2026-99807,high,,20260623,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-99807,7.0.0-22.22,pending,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-22.22?distro=resolute
 CVE-2026-99999,high,,20260623,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-99999,7.0.0-22.22,7.0.0-44.44,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-22.22?distro=resolute
 CVE-2021-3449,high,,20260623,resolute,openssl,,https://ubuntu.com/security/CVE-2021-3449,3.5.5-1ubuntu3.2,3.5.5-1ubuntu3.7,,,pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.2?distro=resolute
 CVE-2021-3711,high,,20260623,resolute,openssl,,https://ubuntu.com/security/CVE-2021-3711,3.5.5-1ubuntu3.2,3.5.5-1ubuntu3.7,,,pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.2?distro=resolute
