@@ -94,6 +94,20 @@ _TEMPLATE = """\
       </picture>
       <h1>Ubuntu CVE Vulnerability Dashboard</h1>
 
+      <div class="p-notification--information" id="update-disclaimer">
+        <div class="p-notification__content">
+          <h5 class="p-notification__title">Update your system on provisioning</h5>
+          <p class="p-notification__message">
+            Every vulnerability with a fixed version available can be mitigated by
+            running a system update, and is automatically mitigated by
+            <code>unattended-upgrades</code>, which is enabled by default on the images.
+            Canonical delivers VM images to Broadcom every two weeks, so CVEs can
+            accumulate between deliveries. This is why it is important to update the
+            system when provisioning.
+          </p>
+        </div>
+      </div>
+
       <div class="p-tabs">
         <div class="p-tabs__list" role="tablist" aria-label="Ubuntu distributions">
           {% for distro in distros %}
