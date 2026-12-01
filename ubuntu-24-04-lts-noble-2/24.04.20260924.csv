@@ -1941,6 +1941,8 @@ CVE-2026-99784,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/secur
 CVE-2026-99792,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-99792,6.8.0-142.142,pending,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
 CVE-2026-99794,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-99794,6.8.0-142.142,pending,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
 CVE-2026-99804,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-99804,6.8.0-142.142,pending,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
+CVE-2026-99806,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-99806,6.8.0-142.142,pending,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
+CVE-2026-99807,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-99807,6.8.0-142.142,pending,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
 CVE-2026-99999,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-99999,6.8.0-142.142,6.8.0-151.151,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
 CVE-2021-3449,high,,20260924,noble,openssl,,https://ubuntu.com/security/CVE-2021-3449,3.0.13-0ubuntu3.15,3.0.13-0ubuntu3.16,,,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?distro=noble
 CVE-2021-3711,high,,20260924,noble,openssl,,https://ubuntu.com/security/CVE-2021-3711,3.0.13-0ubuntu3.15,3.0.13-0ubuntu3.16,,,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?distro=noble
