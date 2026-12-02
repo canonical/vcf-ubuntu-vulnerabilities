@@ -42,7 +42,7 @@ _TEMPLATE = """\
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Ubuntu CVE Vulnerability Dashboard</title>
+  <title>Ubuntu Images on VMware Solution Catalog: CVE Dashboard</title>
   <link rel="icon" href="assets/favicon.png" />
   <link rel="stylesheet" href="vendor/vanilla-framework.min.css" />
   <script>
@@ -92,7 +92,7 @@ _TEMPLATE = """\
              alt="Canonical"
              style="max-height: 5rem; display: block; margin-bottom: 1rem;" />
       </picture>
-      <h1>Ubuntu CVE Vulnerability Dashboard</h1>
+      <h1>Ubuntu Images on VMware Solution Catalog: CVE Dashboard</h1>
 
       <div class="p-notification--information" id="update-disclaimer">
         <div class="p-notification__content">
