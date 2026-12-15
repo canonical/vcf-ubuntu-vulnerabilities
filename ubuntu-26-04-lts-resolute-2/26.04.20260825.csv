@@ -435,6 +435,11 @@ CVE-2026-145903,high,,20260825,resolute,bpftool,,https://ubuntu.com/security/CVE
 CVE-2026-145913,high,,20260825,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-145913,7.7.0+7.0.0-30.30,pending,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-30.30?distro=resolute
 CVE-2026-145915,high,,20260825,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-145915,7.7.0+7.0.0-30.30,pending,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-30.30?distro=resolute
 CVE-2026-145919,high,,20260825,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-145919,7.7.0+7.0.0-30.30,pending,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-30.30?distro=resolute
+CVE-2026-145923,high,,20260825,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-145923,7.7.0+7.0.0-30.30,pending,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-30.30?distro=resolute
+CVE-2026-145924,critical,,20260825,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-145924,7.7.0+7.0.0-30.30,pending,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-30.30?distro=resolute
+CVE-2026-145925,high,,20260825,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-145925,7.7.0+7.0.0-30.30,pending,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-30.30?distro=resolute
+CVE-2026-145926,high,,20260825,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-145926,7.7.0+7.0.0-30.30,pending,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-30.30?distro=resolute
+CVE-2026-145927,high,,20260825,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-145927,7.7.0+7.0.0-30.30,pending,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-30.30?distro=resolute
 CVE-2026-31532,high,,20260825,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-31532,7.7.0+7.0.0-30.30,7.7.0+7.0.0-48.48,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-30.30?distro=resolute
 CVE-2026-31586,high,,20260825,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-31586,7.7.0+7.0.0-30.30,7.7.0+7.0.0-48.48,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-30.30?distro=resolute
 CVE-2026-31588,high,,20260825,resolute,bpftool,,https://ubuntu.com/security/CVE-2026-31588,7.7.0+7.0.0-30.30,7.7.0+7.0.0-48.48,,,pkg:deb/ubuntu/bpftool@7.7.0+7.0.0-30.30?distro=resolute
@@ -2059,6 +2064,11 @@ CVE-2026-145903,high,,20260825,resolute,linux-libc-dev,,https://ubuntu.com/secur
 CVE-2026-145913,high,,20260825,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-145913,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-30.30?distro=resolute
 CVE-2026-145915,high,,20260825,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-145915,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-30.30?distro=resolute
 CVE-2026-145919,high,,20260825,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-145919,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-30.30?distro=resolute
+CVE-2026-145923,high,,20260825,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-145923,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-30.30?distro=resolute
+CVE-2026-145924,critical,,20260825,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-145924,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-30.30?distro=resolute
+CVE-2026-145925,high,,20260825,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-145925,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-30.30?distro=resolute
+CVE-2026-145926,high,,20260825,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-145926,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-30.30?distro=resolute
+CVE-2026-145927,high,,20260825,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-145927,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-30.30?distro=resolute
 CVE-2026-89774,high,,20260825,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-89774,7.0.0-30.30,7.0.0-48.48,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-30.30?distro=resolute
 CVE-2026-89778,high,,20260825,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-89778,7.0.0-30.30,7.0.0-48.48,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-30.30?distro=resolute
 CVE-2026-89779,high,,20260825,resolute,linux-libc-dev,,https://ubuntu.com/security/CVE-2026-89779,7.0.0-30.30,7.0.0-48.48,,,pkg:deb/ubuntu/linux-libc-dev@7.0.0-30.30?distro=resolute
@@ -3007,6 +3017,11 @@ CVE-2026-145903,high,,20260825,resolute,linux-perf,,https://ubuntu.com/security/
 CVE-2026-145913,high,,20260825,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-145913,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-perf@7.0.0-30.30?distro=resolute
 CVE-2026-145915,high,,20260825,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-145915,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-perf@7.0.0-30.30?distro=resolute
 CVE-2026-145919,high,,20260825,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-145919,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-perf@7.0.0-30.30?distro=resolute
+CVE-2026-145923,high,,20260825,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-145923,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-perf@7.0.0-30.30?distro=resolute
+CVE-2026-145924,critical,,20260825,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-145924,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-perf@7.0.0-30.30?distro=resolute
+CVE-2026-145925,high,,20260825,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-145925,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-perf@7.0.0-30.30?distro=resolute
+CVE-2026-145926,high,,20260825,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-145926,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-perf@7.0.0-30.30?distro=resolute
+CVE-2026-145927,high,,20260825,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-145927,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-perf@7.0.0-30.30?distro=resolute
 CVE-2026-31532,high,,20260825,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-31532,7.0.0-30.30,7.0.0-48.48,,,pkg:deb/ubuntu/linux-perf@7.0.0-30.30?distro=resolute
 CVE-2026-31586,high,,20260825,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-31586,7.0.0-30.30,7.0.0-48.48,,,pkg:deb/ubuntu/linux-perf@7.0.0-30.30?distro=resolute
 CVE-2026-31588,high,,20260825,resolute,linux-perf,,https://ubuntu.com/security/CVE-2026-31588,7.0.0-30.30,7.0.0-48.48,,,pkg:deb/ubuntu/linux-perf@7.0.0-30.30?distro=resolute
@@ -4614,6 +4629,11 @@ CVE-2026-145903,high,,20260825,resolute,linux-tools-common,,https://ubuntu.com/s
 CVE-2026-145913,high,,20260825,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-145913,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-30.30?distro=resolute
 CVE-2026-145915,high,,20260825,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-145915,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-30.30?distro=resolute
 CVE-2026-145919,high,,20260825,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-145919,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-30.30?distro=resolute
+CVE-2026-145923,high,,20260825,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-145923,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-30.30?distro=resolute
+CVE-2026-145924,critical,,20260825,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-145924,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-30.30?distro=resolute
+CVE-2026-145925,high,,20260825,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-145925,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-30.30?distro=resolute
+CVE-2026-145926,high,,20260825,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-145926,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-30.30?distro=resolute
+CVE-2026-145927,high,,20260825,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-145927,7.0.0-30.30,pending,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-30.30?distro=resolute
 CVE-2026-31532,high,,20260825,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-31532,7.0.0-30.30,7.0.0-48.48,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-30.30?distro=resolute
 CVE-2026-31586,high,,20260825,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-31586,7.0.0-30.30,7.0.0-48.48,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-30.30?distro=resolute
 CVE-2026-31588,high,,20260825,resolute,linux-tools-common,,https://ubuntu.com/security/CVE-2026-31588,7.0.0-30.30,7.0.0-48.48,,,pkg:deb/ubuntu/linux-tools-common@7.0.0-30.30?distro=resolute
