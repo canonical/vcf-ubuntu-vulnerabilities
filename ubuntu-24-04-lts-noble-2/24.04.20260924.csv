@@ -960,6 +960,11 @@ CVE-2026-143781,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/secu
 CVE-2026-145903,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-145903,6.8.0-142.142,pending,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
 CVE-2026-145913,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-145913,6.8.0-142.142,pending,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
 CVE-2026-145919,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-145919,6.8.0-142.142,pending,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
+CVE-2026-145923,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-145923,6.8.0-142.142,pending,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
+CVE-2026-145924,critical,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-145924,6.8.0-142.142,pending,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
+CVE-2026-145925,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-145925,6.8.0-142.142,pending,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
+CVE-2026-145926,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-145926,6.8.0-142.142,pending,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
+CVE-2026-145927,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-145927,6.8.0-142.142,pending,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
 CVE-2026-22984,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-22984,6.8.0-142.142,6.8.0-155.155,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
 CVE-2026-22990,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-22990,6.8.0-142.142,6.8.0-155.155,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
 CVE-2026-22992,high,,20260924,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-22992,6.8.0-142.142,6.8.0-155.155,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-142.142?distro=noble
