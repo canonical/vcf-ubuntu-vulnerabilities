@@ -13467,9 +13467,11 @@ CVE-2026-99957,high,,20260410,noble,linux-tools-common,,https://ubuntu.com/secur
 CVE-2026-99979,high,,20260410,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-99979,6.8.0-107.107,pending,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-107.107?distro=noble
 CVE-2026-99990,high,,20260410,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-99990,6.8.0-107.107,pending,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-107.107?distro=noble
 CVE-2026-99999,high,,20260410,noble,linux-tools-common,,https://ubuntu.com/security/CVE-2026-99999,6.8.0-107.107,6.8.0-155.155,,,pkg:deb/ubuntu/linux-tools-common@6.8.0-107.107?distro=noble
+CVE-2026-150246,high,,20260410,noble,login,,https://ubuntu.com/security/CVE-2026-150246,1:4.13+dfsg1-4ubuntu3.2,pending,,,pkg:deb/ubuntu/login@1:4.13+dfsg1-4ubuntu3.2?distro=noble
 CVE-2021-3449,high,,20260410,noble,openssl,,https://ubuntu.com/security/CVE-2021-3449,3.0.13-0ubuntu3.9,3.0.13-0ubuntu3.18,,,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.9?distro=noble
 CVE-2021-3711,high,,20260410,noble,openssl,,https://ubuntu.com/security/CVE-2021-3711,3.0.13-0ubuntu3.9,3.0.13-0ubuntu3.18,,,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.9?distro=noble
 CVE-2022-0778,high,,20260410,noble,openssl,,https://ubuntu.com/security/CVE-2022-0778,3.0.13-0ubuntu3.9,3.0.13-0ubuntu3.18,,,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.9?distro=noble
 CVE-2023-0286,high,,20260410,noble,openssl,,https://ubuntu.com/security/CVE-2023-0286,3.0.13-0ubuntu3.9,3.0.13-0ubuntu3.18,,,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.9?distro=noble
 CVE-2026-45447,high,,20260410,noble,openssl,,https://ubuntu.com/security/CVE-2026-45447,3.0.13-0ubuntu3.9,3.0.13-0ubuntu3.18,,,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.9?distro=noble
 CVE-2026-84782,high,,20260410,noble,openssl,,https://ubuntu.com/security/CVE-2026-84782,3.0.13-0ubuntu3.9,3.0.13-0ubuntu3.18,,,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.9?distro=noble
+CVE-2026-150246,high,,20260410,noble,passwd,,https://ubuntu.com/security/CVE-2026-150246,1:4.13+dfsg1-4ubuntu3.2,pending,,,pkg:deb/ubuntu/passwd@1:4.13+dfsg1-4ubuntu3.2?distro=noble
